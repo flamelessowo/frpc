@@ -1,0 +1,4 @@
+click==8.3.0
+greenlet==3.2.4
+h11==0.16.0
+packaging==25.0
